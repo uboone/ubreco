@@ -1,3 +1,5 @@
+add_compile_options(-Wno-maybe-uninitialized)
+
 include(uboone_tool::CBoolAlgoBase)
 
 cet_build_plugin(
